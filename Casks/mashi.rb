@@ -1,6 +1,6 @@
 cask "mashi" do
   version "1.7.1"
-  sha256 "7b67dbec8a07d3f64ebe60316cefffda43332f5d0012b44b85060fda5120d7a1"
+  sha256 "6a06a5aaf3c396a5546120721046f1e63479882eb6d1d56677c6d71cd6a94323"
 
   url "https://github.com/notxnarayan/mashi/releases/download/v#{version}/Mashi.zip"
   name "Mashi"
