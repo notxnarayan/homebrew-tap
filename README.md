@@ -1,6 +1,8 @@
 # Homebrew tap for Mashi
 
 ```bash
+brew tap notxnarayan/tap
+brew trust --cask notxnarayan/tap/mashi
 brew install --cask notxnarayan/tap/mashi
 ```
 
